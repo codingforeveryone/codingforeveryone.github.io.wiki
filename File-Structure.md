@@ -1,0 +1,2 @@
+* The [/site directory](https://github.com/codingforeveryone/codingforeveryone.github.io/tree/master/site) is being used to develop a Bootstrap proof of concept site.
+* The [root directory](https://github.com/codingforeveryone/codingforeveryone.github.io) is being used to work on the main Jekyll site.
