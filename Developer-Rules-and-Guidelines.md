@@ -1,2 +1,2 @@
 * Pushing to the repo - Should follow the same contribution workflow as outlined in the the [READMEs repo guidance document](https://github.com/codingforeveryone/READMEs/blob/master/contribution-workflow.md) but adjusted for this repo.
-* Pull requests - Should address one of the repo's [issues](https://github.com/codingforeveryone/codingforeveryone.github.io/issues) if it does not then an appropriate issue should be created.
+* Pull requests - Should address one of the repo's [issues] - (https://github.com/codingforeveryone/codingforeveryone.github.io/issues) if it does not then an appropriate issue should be created.
